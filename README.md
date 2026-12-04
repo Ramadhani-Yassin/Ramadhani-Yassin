@@ -27,10 +27,12 @@ A versatile developer blending **Technical expertise** with **Accounting acumen*
 
 
 **Core Competencies:**  
-✔️ Network Administration  
-✔️ Cross-Platform Development  
-✔️ Database Architecture  
-✔️ Digital Branding Strategy  
+✔️ Software as Services (SaaS) 
+✔️ AI Integrations & Automations
+✔️ Web Development
+✔️ Mobile Apps Development 
+✔️ System Analysis & Designing
+✔️ SEO Optimisation 
 
 ---
 ## 🌐 Project Portfolio
